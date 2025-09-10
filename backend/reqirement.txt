@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+motor
+pydantic
+python-dotenv
+google-generativeai
+openai
+httpx
+python-multipart
+sqlalchemy
+databases
+passlib[bcrypt]
+alembic
+pytest
